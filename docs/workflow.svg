@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="A direct message passes through sender checks, a read-only worker and reply review">
+<title>A direct message passes through sender checks, a read-only worker and reply review</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#101d38"/>
+<stop offset="1" stop-color="#183966"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="260" rx="20" fill="url(#bg)"/>
+<text x="160" y="46" fill="#f8fafc" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="600">DingTalk</text>
+<text x="160" y="228" fill="#c6d4e4" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400">Sender + chat</text>
+<path d="M290 130h56m-10 -10l10 10 -10 10" fill="none" stroke="#81d5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="46" fill="#f8fafc" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="600">Codex</text>
+<text x="480" y="228" fill="#c6d4e4" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400">Read-only sources</text>
+<path d="M610 130h56m-10 -10l10 10 -10 10" fill="none" stroke="#81d5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="46" fill="#f8fafc" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="600">Reply policy</text>
+<text x="800" y="228" fill="#c6d4e4" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400">Reply or handoff</text>
+<rect x="62" y="79" width="153" height="51" rx="17" fill="#81d5ff"/>
+<rect x="108" y="139" width="153" height="46" rx="17" fill="#e8f8ff"/>
+<circle cx="109" cy="104" r="6" fill="#103452"/>
+<circle cx="138" cy="104" r="6" fill="#103452"/>
+<circle cx="167" cy="104" r="6" fill="#103452"/>
+<path d="M131 162h103" fill="none" stroke="#5488a3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="397" y="75" width="166" height="113" rx="15" fill="#0c1731"/>
+<path d="M398 104h164" fill="none" stroke="#39587e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426 127l20 16 -20 16m40 -3h37" fill="none" stroke="#5ef2cd" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="418" cy="90" r="4" fill="#ffb361"/>
+<circle cx="434" cy="90" r="4" fill="#81d5ff"/>
+<circle cx="450" cy="90" r="4" fill="#5ef2cd"/>
+<path d="M759 131h30q8 0 8 -8v-18q0 -8 8 -8h34M797 126v33q0 8 8 8h34" fill="none" stroke="#81d5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="741" cy="131" r="17" fill="#81d5ff"/>
+<circle cx="856" cy="97" r="21" fill="#5ef2cd"/>
+<circle cx="856" cy="167" r="21" fill="#ffb361"/>
+<path d="M846 97l7 7 12 -14M850 160v14m12 -14v14" fill="none" stroke="#172747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
