@@ -1,0 +1,7 @@
+/bin/
+/state/
+/config.local.toml
+/resources/*
+!/resources/.gitkeep
+/.idea/
+__pycache__/
